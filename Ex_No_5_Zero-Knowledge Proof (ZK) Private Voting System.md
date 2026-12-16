@@ -76,4 +76,16 @@ Prevents vote tampering while maintaining voter privacy.
 
 Mimics real-world ZK voting applications in governance and DAOs.
 
+
+# OUTPUT
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-07 194545" src="https://github.com/user-attachments/assets/e1c3dcb8-9b13-4a81-946d-177f09900870" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-07 194628" src="https://github.com/user-attachments/assets/425da54d-0edf-4ae4-b36d-1c8d46b6d5f5" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-07 194645" src="https://github.com/user-attachments/assets/3a514a78-fd16-4a24-b9d2-3a4de386a589" />
+
+
+
+
 # RESULT: 
+
+Successfully implemented a fully private and transparent voting system using Zero-Knowledge Proofs (ZKPs). This ensures that votes are counted fairly without revealing who voted for whom.
